@@ -17,7 +17,7 @@ void bubble_sort(int *arr, int n) {
 }
 
 void selection_sort(int *arr, int n) {
-    /* TODO: implementar */
+    
     (void)arr;
     (void)n;
 }
@@ -31,7 +31,12 @@ void insertion_sort(int *arr, int n) {
 /* ── Búsqueda ─────────────────────────────────────────── */
 
 int busqueda_lineal(int *arr, int n, int valor) {
-    /* TODO: implementar */
+
+    for (int i = 0; i < n-1; i++) {
+        if (arr[i] == valor) {
+            return i; // Retorna el índice de la primera aparición
+        }
+    }
     (void)arr;
     (void)n;
     (void)valor;
