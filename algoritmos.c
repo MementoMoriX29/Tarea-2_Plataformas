@@ -51,15 +51,15 @@ void insertion_sort(int *arr, int n) {
 
 
 int busqueda_lineal(int *arr, int n, int valor) {
+    
+    int i;
 
-    for (int i = 0; i < n-1; i++) {
-        if (arr[i] == valor) {
-            return i; // Retorna el índice de la primera aparición
+    for (i = 0; i < n; i++) {
+        if (*(arr + i) == valor) {
+            return i;
         }
     }
-    (void)arr;
-    (void)n;
-    (void)valor;
+
     return -1;
 }
 
