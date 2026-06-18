@@ -24,6 +24,18 @@ void bubble_sort(int *arr, int n) {
 }
 
 void selection_sort(int *arr, int n) {
+    int min_idx, tmp; // definimos las variables para el min y para una temporal
+    for (int i = 0; i < n - 1; i++) {
+        min_idx = i;
+        for (int j = i + 1; j < n; j++) {
+            if (*(arr+j) < *(arr+min_idx)) {
+                min_idx = j;
+            }
+        }
+        tmp = *(arr+i);
+        *(arr+i) = *(arr+min_idx);
+        *(arr+min_idx) = tmp;
+    }
     
     (void)arr;
     (void)n;
